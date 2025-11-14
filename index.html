@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restoran Sakura - Masakan Jepang Autentik</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style2.css">
+
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="70">
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#home"><i class="fas fa-tree text-primary me-2"></i>Sakura</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimoni</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-sm btn-primary ms-2 text-white" href="#order">Pesan
+                            Sekarang</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section" id="home">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto text-center">
+                    <h1 class="display-2 fw-bold mb-3 animate__animated animate__fadeInDown">Restoran Sakura</h1>
+                    <p class="lead mb-5 animate__animated animate__fadeInUp">Menikmati Keautentikan Rasa Jepang di
+                        Setiap Suapan, disajikan dengan hati.</p>
+                    <a href="#menu" class="btn btn-outline-light btn-lg animate__animated animate__zoomIn">Jelajahi
+                        Menu</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <section class="py-5 bg-white" id="about">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <h2 class="section-title text-start">Tentang Kami</h2>
+                    <p class="lead text-primary fw-bold">Sejak 2010, Restoran Sakura telah menghadirkan pengalaman
+                        kuliner Jepang yang autentik.</p>
+                    <p>Dibuat oleh Chef Kenji Yamamoto yang telah berpengalaman lebih dari 20 tahun dalam seni kuliner
+                        Jepang, setiap hidangan kami disiapkan dengan **bahan-bahan pilihan** dan teknik tradisional
+                        yang telah disempurnakan.</p>
+                    <p>Kami berkomitmen untuk memberikan pengalaman makan yang tak terlupakan dengan suasana yang hangat
+                        dan pelayanan yang ramah. Kualitas dan kesegaran adalah prioritas kami.</p>
+                    <div class="row mt-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary rounded-circle p-3 me-3 text-center"
+                                    style="width: 50px; height: 50px;">
+                                    <i class="fas fa-utensils text-white"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0 fw-bold">Masakan Autentik</h5>
+                                    <p class="text-muted mb-0">Resep tradisional Jepang</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary rounded-circle p-3 me-3 text-center"
+                                    style="width: 50px; height: 50px;">
+                                    <i class="fas fa-seedling text-white"></i>
+                                </div>
+                                <div>
+                                    <h5 class="mb-0 fw-bold">Bahan Segar</h5>
+                                    <p class="text-muted mb-0">Disediakan setiap hari</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1150&q=80"
+                        class="img-fluid rounded-4 shadow-lg" alt="Interior Restoran Jepang" width="500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-5" id="menu" style="background-color: #f7f7f7;">
+        <div class="container py-5">
+            <h2 class="section-title text-center mb-5">🍱 Menu Lengkap Restoran Sakura</h2>
+            <p class="text-center lead text-muted mb-5">Pilihan hidangan autentik Jepang yang dibuat dengan sepenuh
+                hati.</p>
+
+            <ul class="nav nav-pills mb-3 justify-content-center" id="menuTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="makanan-tab" data-bs-toggle="tab" data-bs-target="#makanan"
+                        type="button" role="tab" aria-controls="makanan" aria-selected="true">
+                        <i class="fas fa-drumstick-bite me-2"></i>Makanan Utama
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="minuman-tab" data-bs-toggle="tab" data-bs-target="#minuman"
+                        type="button" role="tab" aria-controls="minuman" aria-selected="false">
+                        <i class="fas fa-glass-whiskey me-2"></i>Minuman
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="dessert-tab" data-bs-toggle="tab" data-bs-target="#dessert"
+                        type="button" role="tab" aria-controls="dessert" aria-selected="false">
+                        <i class="fas fa-ice-cream me-2"></i>Menu Dessert
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="menuTabsContent">
+
+                <!-- Makanan Utama -->
+                <div class="tab-pane fade show active" id="makanan" role="tabpanel" aria-labelledby="makanan-tab">
+                    <div class="row g-4 mt-3">
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/68/2a/e1/682ae1a9a7fd29a1092cbeb74ad9adb3.jpg"
+                                    class="menu-img me-3 rounded" alt="Sushi Platter" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Sushi<span class="text-danger ms-2">Rp 70.000</span></h5>
+                                    <p class="text-muted mb-0">Sushi segar dengan potongan ikan pilihan yang lembut dan
+                                        nikmat.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/1200x/fa/45/43/fa4543a5f34b12dfd6c8983ca753c405.jpg"
+                                    class="menu-img me-3 rounded" alt="Ramen Tonkotsu" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Ramen<span class="text-danger ms-2">Rp 30.000</span></h5>
+                                    <p class="text-muted mb-0">Ramen hangat dengan kuah gurih dan topping yang menggugah
+                                        selera.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/ad/11/b7/ad11b7914a7d97986c075c029a81fb80.jpg"
+                                    class="menu-img me-3 rounded" alt="Gyudon" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Yakitori<span class="text-danger ms-2">Rp 40.000</span>
+                                    </h5>
+                                    <p class="text-muted mb-0">Yakitori ayam panggang dengan bumbu manis gurih yang
+                                        aromanya menggoda.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/1200x/d8/7a/20/d87a2045628f476d313b93701036888d.jpg"
+                                    class="menu-img me-3 rounded" alt="Okonomiyaki" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Donburi<span class="text-danger ms-2">Rp 60.000</span></h5>
+                                    <p class="text-muted mb-0">Donburi nasi hangat dengan topping daging lezat dan saus
+                                        khas Jepang.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Menu tambahan makanan utama (yang kedua) -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/61/dc/f0/61dcf043b0df2273faec998ef70cdf38.jpg"
+                                    class="menu-img me-3 rounded" alt="Okonomiyaki" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Okonomiyaki<span class="text-danger ms-2">Rp 70.000</span>
+                                    </h5>
+                                    <p class="text-muted mb-0">Okonomiyaki lembut dengan isian sayuran segar dan saus
+                                        khas Jepang yang gurih manis</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/1200x/58/69/b0/5869b0855a38d1210a2edd57d7e73aea.jpg"
+                                    class="menu-img me-3 rounded" alt="Sashimi" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Sashimi<span class="text-danger ms-2">Rp 30.000</span></h5>
+                                    <p class="text-muted mb-0">Sashimi segar dengan irisan ikan pilihan yang lembut dan
+                                        nikmat.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/4f/d3/24/4fd324f669437f4a0087ef54ca374e19.jpg"
+                                    class="menu-img me-3 rounded" alt="Chawanmushi" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Chawanmushi<span class="text-danger ms-2">Rp 40.000</span>
+                                    </h5>
+                                    <p class="text-muted mb-0">Chawanmushi kustar telur gurih ala Jepang yang dikukus,
+                                        memiliki tekstur selembut sutra dengan kaldu dashi yang kaya rasa.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/1200x/74/b7/d2/74b7d2b8c1ba534f0c545c14358fc6e9.jpg"
+                                    class="menu-img me-3 rounded" alt="Miso Zuke Salmon" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Mizo Zuke Salmon<span class="text-danger ms-2">Rp
+                                            45.000</span></h5>
+                                    <p class="text-muted mb-0">Miso Zuke Salmon (atau Salmon Misozuke/Miso-marinated
+                                        Salmon) adalah hidangan ikan salmon gaya Jepang, di mana potongan ikan salmon
+                                        direndam atau dimarinasi dalam bumbu yang terbuat dari pasta miso.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Minuman -->
+                <div class="tab-pane fade" id="minuman" role="tabpanel" aria-labelledby="minuman-tab">
+                    <div class="row g-4 mt-3">
+                        <!-- 1 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdiFgjePUV-KaSKqpX2Kdb21uES5wbj2oyXA&s"
+                                    class="menu-img me-3 rounded" alt="Teh Hojicha Panas" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Teh Hojicha Panas<span class="text-danger ms-2">Rp
+                                            20.000</span></h5>
+                                    <p class="text-muted mb-0">Teh hojicha panas adalah teh hijau Jepang yang
+                                        dipanggang, beraroma lembut dan tidak pahit.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7oWm9TLn3lA2hOaRW5AmJzAnUuz2W88Jm3g&s"
+                                    class="menu-img me-3 rounded" alt="Es Matcha Latte" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Es Matcha Latte<span class="text-danger ms-2">Rp
+                                            25.000</span></h5>
+                                    <p class="text-muted mb-0">Perpaduan teh hijau matcha dengan susu segar dan es,
+                                        menyegarkan dan nikmat.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/32/4a/0b/324a0b95f9362a4ea382287dd45b7825.jpg"
+                                    class="menu-img me-3 rounded" alt="Meron Soda" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Meron Soda<span class="text-danger ms-2">Rp 30.000</span>
+                                    </h5>
+                                    <p class="text-muted mb-0">Minuman berkarbonasi rasa melon khas Jepang, sering
+                                        disajikan dengan es krim di atasnya.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://cdn.timesmedia.co.id/images/2020/04/26/kohi.jpg"
+                                    class="menu-img me-3 rounded" alt="Aisu Kohi" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Aisu Kohi<span class="text-danger ms-2">Rp 25.000</span>
+                                    </h5>
+                                    <p class="text-muted mb-0">Kopi dingin ala Jepang yang disajikan dengan es batu,
+                                        ringan dan menyegarkan.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/a8/83/3d/a8833db067e78f855128bc140180d7ad.jpg"
+                                    class="menu-img me-3 rounded" alt="Yuzu Soda" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Yuzu Soda<span class="text-danger ms-2">Rp 28.000</span>
+                                    </h5>
+                                    <p class="text-muted mb-0">Minuman soda segar dengan aroma citrus yuzu khas Jepang
+                                        yang menyegarkan.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/14/35/9c/14359c2cfafdb5144e3508525adec7fc.jpg"
+                                    class="menu-img me-3 rounded" alt="Matcha Frappe" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Bubble tea<span class="text-danger ms-2">Rp 35.000</span>
+                                    </h5>
+                                    <p class="text-muted mb-0">Bubble tea adalah minuman teh asal Taiwan yang populer,
+                                        terbuat dari campuran teh, susu, pemanis, dan bola-bola tapioka kenyal yang
+                                        disebut bubble atau boba.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 7 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/31/87/a0/3187a0c41a02d576eac7ca3bfcf046a8.jpg"
+                                    class="menu-img me-3 rounded" alt="Milk Tea Jepang" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Japanese Milk Tea<span class="text-danger ms-2">Rp
+                                            22.000</span></h5>
+                                    <p class="text-muted mb-0">Japanese milk tea adalah minuman teh susu populer di
+                                        Jepang yang dikenal dengan nama Royal Milk Tea. Minuman ini terbuat dari
+                                        campuran teh hitam pekat, susu segar, dan gula atau pemanis lainnya,
+                                        menghasilkan rasa yang lembut, kaya, dan creamy.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 8 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/d2/f8/02/d2f80209307d4d291e7aea7d2a58f9e2.jpg"
+                                    class="menu-img me-3 rounded" alt="Sakura Smoothie" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Sencha<span class="text-danger ms-2">Rp 30.000</span></h5>
+                                    <p class="text-muted mb-0">Sencha adalah jenis teh hijau yang paling populer di
+                                        Jepang, yang dikenal dengan rasa segarnya dan sedikit pahit yang bisa
+                                        digambarkan sebagai sayuran, hijau, rumput laut, atau rumput. </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Dessert -->
+                <div class="tab-pane fade" id="dessert" role="tabpanel" aria-labelledby="dessert-tab">
+                    <div class="row g-4 mt-3">
+                        <!-- 1 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/1200x/69/92/14/6992140236a0bb43c35c3fc545c4b6d4.jpg"
+                                    class="menu-img me-3 rounded" alt="Mochi" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Dorayaki<span class="text-danger ms-2">Rp 15.000</span>
+                                    </h5>
+                                    <p class="text-muted mb-0">Dorayaki adalah kue tradisional Jepang berbentuk bundar,
+                                        terbuat dari dua lembar pancake lembut yang direkatkan dengan isian selai kacang
+                                        merah manis</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 2 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/9a/b3/4b/9ab34b4fe034392b031ffd970835fd03.jpg"
+                                    class="menu-img me-3 rounded" alt="Dorayaki" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Mochi<span class="text-danger ms-2">Rp 15.000</span></h5>
+                                    <p class="text-muted mb-0">Mochi adalah kue tradisional Jepang yang terbuat dari
+                                        beras ketan (\(mochigome\)) yang ditumbuk hingga menjadi adonan lembut dan
+                                        lengket. Kue ini memiliki tekstur kenyal dan biasanya diisi dengan berbagai
+                                        isian seperti pasta kacang merah, buah, atau es krim. </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/a6/3f/6d/a63f6ddf644f70bc6c51b0ba622bac65.jpg"
+                                    class="menu-img me-3 rounded" alt="Kakigori" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Taiyaki<span class="text-danger ms-2">Rp 25.000</span></h5>
+                                    <p class="text-muted mb-0">Taiyaki adalah jajanan kaki lima khas Jepang berupa kue
+                                        berbentuk ikan yang dibuat dari adonan mirip wafel atau panekuk.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/c8/f0/6d/c8f06d1f98d691b13daeb1a93ab09f32.jpg"
+                                    class="menu-img me-3 rounded" alt="Matcha Ice Cream" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Uiro<span class="text-danger ms-2">Rp 16.000</span></h5>
+                                    <p class="text-muted mb-0">Uiro adalah sejenis kue kukus tradisional Jepang yang
+                                        kenyal dan manis, terbuat dari campuran tepung beras (atau kadang tepung ketan),
+                                        gula, dan air.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/1200x/84/45/21/8445219528df91579ade782512318935.jpg"
+                                    class="menu-img me-3 rounded" alt="Taiyaki" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Kakigori<span class="text-danger ms-2">Rp 20.000</span>
+                                    </h5>
+                                    <p class="text-muted mb-0">Kakigori adalah hidangan penutup es serut khas Jepang
+                                        yang terdiri dari es yang diserut sangat halus, diberi sirup manis dan pemanis
+                                        lainnya seperti susu kental manis. </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 6 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/736x/53/09/7c/53097c2cad06dded77a94541cc254502.jpg"
+                                    class="menu-img me-3 rounded" alt="Daifuku" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Wagashi<span class="text-danger ms-2">Rp 15.000</span></h5>
+                                    <p class="text-muted mb-0">Wagashi adalah manisan tradisional Jepang yang dibuat
+                                        dari bahan-bahan nabati seperti tepung beras, gula, dan pasta kacang manis
+                                        (seperti pasta kacang merah/adzuki). </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 7 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/1200x/8a/51/74/8a5174e561ee10f04a3a4f578e455a27.jpg"
+                                    class="menu-img me-3 rounded" alt="Anmitsu" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Anmitsu<span class="text-danger ms-2">Rp 27.000</span></h5>
+                                    <p class="text-muted mb-0">Anmitsu adalah hidangan penutup tradisional Jepang yang
+                                        terdiri dari agar-agar kubus (kanten), pasta kacang merah manis (anko), dan
+                                        sirup gula hitam (kuromitsu).</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 8 -->
+                        <div class="col-md-6">
+                            <div class="menu-item d-flex align-items-center p-3 bg-white rounded shadow-sm">
+                                <img src="https://i.pinimg.com/1200x/1c/41/00/1c4100dea28028e2a8a84420c17df1ae.jpg"
+                                    class="menu-img me-3 rounded" alt="Yokan" width="100" height="100">
+                                <div>
+                                    <h5 class="fw-bold mb-0">Fluffy pancakes<span class="text-danger ms-2">Rp
+                                            20.000</span></h5>
+                                    <p class="text-muted mb-0">Fluffy pancakes adalah jenis panekuk atau kue dadar yang
+                                        memiliki tekstur sangat lembut, ringan, dan mengembang seperti awan. </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+
+                <section class="py-5 bg-white" id="testimonials">
+                    <div class="container py-5">
+                        <h2 class="section-title">✨ Testimoni Pelanggan Setia</h2>
+                        <div class="row g-4">
+                            <div class="col-md-4">
+                                <div class="card shadow-lg h-100 testimonial-card">
+                                    <div class="card-body text-center">
+
+                                        <p class="card-text fst-italic mt-3">"Makanannya enak sekali! Rasa **ramennya
+                                            autentik** dan
+                                            porsinya pas. Suasana restorannya juga nyaman sekali."</p>
+                                        <p class="text-warning mb-1">⭐⭐⭐⭐⭐</p>
+                                        <h6 class="card-subtitle text-muted fw-bold">– Andi S., Jakarta</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="card shadow-lg h-100 testimonial-card">
+                                    <div class="card-body text-center">
+
+                                        <p class="card-text fst-italic mt-3">"**Sushi segar** dan pelayanan cepat.
+                                            Minuman
+                                            matcha-nya juga mantap! Pasti akan kembali lagi."</p>
+                                        <p class="text-warning mb-1">⭐⭐⭐⭐</p>
+                                        <h6 class="card-subtitle text-muted fw-bold">– Sinta D., Bandung</h6>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-md-4">
+                                <div class="card shadow-lg h-100 testimonial-card">
+                                    <div class="card-body text-center">
+
+                                        <p class="card-text fst-italic mt-3">"Tempat nyaman, staf ramah, dan
+                                            **okonomiyaki-nya super
+                                            lembut**. Pengalaman makan yang menyenangkan."</p>
+                                        <p class="text-warning mb-1">⭐⭐⭐⭐⭐</p>
+                                        <h6 class="card-subtitle text-muted fw-bold">– Rudi H., Surabaya</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="py-5 bg-light-custom" id="order">
+                    <div class="container py-5">
+                        <div class="card order-card p-4 p-md-5 mx-auto shadow-lg" style="max-width: 700px;">
+                            <h2 class="section-title text-center mb-4">Pesan Sekarang</h2>
+                            <p class="text-center text-muted mb-4">
+                                Isi formulir di bawah untuk pemesanan makanan & minuman *takeaway*.
+                            </p>
+
+                            <div id="alertSuccess" class="alert alert-success d-none" role="alert">
+                                <i class="fas fa-check-circle me-2"></i> Pesanan Anda telah diterima! Kami akan segera
+                                menghubungi
+                                Anda. Terima kasih!
+                                <hr>
+                                <div id="detailPesanan" class="mt-2"></div>
+                            </div>
+
+                            <form id="form-pesanan">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label fw-bold" for="nama">Nama Lengkap</label>
+                                        <input type="text" class="form-control" id="nama"
+                                            placeholder="Cth: Budi Santoso" required>
+                                        <div id="namaError" class="form-text text-danger"></div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label fw-bold" for="nohp">No HP (Wajib dimulai 08)</label>
+                                        <input type="tel" class="form-control" id="nohp" pattern="08[0-9]{8,}"
+                                            placeholder="Cth: 081234567890" required>
+                                        <div id="nohpError" class="form-text text-danger"></div>
+                                    </div>
+                                </div>
+
+                                <h5 class="mt-4 mb-3 text-primary fw-bold">Pilihan Pesanan</h5>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-bold" for="menu-makanan">Menu Makanan Utama</label>
+                                    <select class="form-select" id="menu-makanan" required>
+                                        <option value="">-- Pilih menu utama --</option>
+                                        <option value="Sushi Platter">Sushi</option>
+                                        <option value="Ramen Tonkotsu">Ramen</option>
+                                        <option value="Yakitori Set">Yakitori Set</option>
+                                        <option value="Gyudon (Donburi)">Donburi</option>
+                                        <option value="Okonomiyaki Osaka">Okonomiyaki</option>
+                                        <option value="Sashimi Moriawase">Sashimi</option>
+                                        <option value="Sashimi Moriawase">Chawanmushi</option>
+                                        <option value="Sashimi Moriawase">Mizo Zuke Salmon</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-bold" for="menu-minuman">Menu Minuman</label>
+                                    <select class="form-select" id="menu-minuman" required>
+                                        <option value="">-- Pilih menu minuman --</option>
+                                        <option value="Teh Hojicha (Panas)">Teh Hojicha (Panas)</option>
+                                        <option value="Es Matcha Latte">Es Matcha Latte</option>
+                                        <option value="Meron Soda Float">Meron Soda</option>
+                                        <option value="Aisu Kohi (Kopi Dingin)">Aisu Kohi (Kopi Dingin)</option>
+                                        <option value="Mugicha (Teh Jelai)">Yuzu Soda</option>
+                                        <option value="Aojiru (Jus Hijau)">Bubble Tea</option>
+                                        <option value="Aojiru (Jus Hijau)">Japanese Milk Tea</option>
+                                        <option value="Aojiru (Jus Hijau)">Sencha</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-bold" for="menu-penutup">Menu Makanan Penutup</label>
+                                    <select class="form-select" id="menu-penutup" required>
+                                        <option value="">-- Pilih menu makanan penutup --</option>
+                                        <option value="Mochi">Dorayaki</option>
+                                        <option value="Dorayaki">Mochi</option>
+                                        <option value="Taiyaki">Taiyaki</option>
+                                        <option value="Anmitsu">Uiro</option>
+                                        <option value="Kakigori">Kakigori</option>
+                                        <option value="Dango">Wagashi</option>
+                                        <option value="Manju">Anmitsu</option>
+                                        <option value="Yokan">Fluffy pancakes</option>
+
+
+                                    </select>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">
+                                    <i class="fas fa-paper-plane me-2"></i>Kirim Pesanan
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+
+                <script>
+                    document.getElementById("form-pesanan").addEventListener("submit", function (e) {
+                        e.preventDefault();
+
+                        const nama = document.getElementById("nama").value.trim();
+                        const nohp = document.getElementById("nohp").value.trim();
+                        const makanan = document.getElementById("menu-makanan").value;
+                        const minuman = document.getElementById("menu-minuman").value;
+                        // PERBAIKAN: Mengambil nilai menu penutup
+                        const penutup = document.getElementById("menu-penutup").value;
+
+                        // Reset pesan error
+                        document.getElementById("namaError").textContent = "";
+                        document.getElementById("nohpError").textContent = "";
+
+                        let valid = true;
+
+                        if (nama === "") {
+                            document.getElementById("namaError").textContent = "Nama wajib diisi.";
+                            valid = false;
+                        }
+
+                        if (!/^08[0-9]{8,}$/.test(nohp)) {
+                            document.getElementById("nohpError").textContent = "Nomor HP tidak valid (harus dimulai 08 dan minimal 10 digit).";
+                            valid = false;
+                        }
+
+                        if (!valid) return;
+
+                        // Tampilkan alert sukses dengan detail pesanan
+                        const alertBox = document.getElementById("alertSuccess");
+                        const detailPesanan = document.getElementById("detailPesanan");
+
+                        // PERBAIKAN: Menambahkan Menu Makanan Penutup ke detail pesanan
+                        detailPesanan.innerHTML = `
+                <strong>Nama:</strong> ${nama}<br>
+                <strong>No HP:</strong> ${nohp}<br>
+                <strong>Menu Makanan:</strong> ${makanan || '-'}<br>
+                <strong>Menu Minuman:</strong> ${minuman || '-'}<br>
+                <strong>Menu Makanan Penutup:</strong> ${penutup || '-'}
+            `;
+
+                        alertBox.classList.remove("d-none");
+                        alertBox.scrollIntoView({ behavior: "smooth" });
+
+                        // Reset form setelah kirim
+                        document.getElementById("form-pesanan").reset();
+
+                        // Sembunyikan alert setelah 8 detik
+                        setTimeout(() => {
+                            alertBox.classList.add("d-none");
+                        }, 8000);
+                    });
+                </script>
+
+
+                <section class="py-5 bg-white" id="contact">
+                    <div class="container py-5">
+                        <h2 class="section-title">📍 Hubungi Kami & Lokasi</h2>
+                        <div class="row">
+                            <div class="col-lg-4 mb-5 mb-lg-0">
+                                <h4 class="footer-title">Informasi Kontak</h4>
+                                <ul class="list-unstyled contact-info">
+                                    <li><i class="fas fa-map-marker-alt text-primary me-3"></i> Jl. Sakura No. 123,
+                                        **Jakarta
+                                        Selatan**</li>
+                                    <li><i class="fas fa-phone text-primary me-3"></i> **+62 21 7654 3210**</li>
+                                    <li><i class="fas fa-envelope text-primary me-3"></i> info@restoransakura.com</li>
+                                </ul>
+
+                                <h4 class="footer-title mt-4">Jam Operasional</h4>
+                                <ul class="list-unstyled operation-hours">
+                                    <li><i class="fas fa-clock text-primary me-3"></i> <span>Senin - Jumat:</span>
+                                        **11:00 - 22:00**
+                                    </li>
+                                    <li><i class="fas fa-clock text-primary me-3"></i> <span>Sabtu - Minggu:</span>
+                                        **10:00 -
+                                        23:00**</li>
+                                </ul>
+                            </div>
+
+                            <div class="col-lg-8">
+                                <div class="map-container shadow-lg">
+                                    <iframe
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.302396102603!2d106.8186178!3d-6.222222!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3fe2b059f37%3A0x6b4e062c3e2e2e2e!2sGelora%20Bung%20Karno!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid"
+                                        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+
+
+                <footer class="bg-dark">
+                    <div class="container py-5">
+                        <div class="row">
+                            <div class="col-md-4 mb-4 mb-md-0">
+                                <h4 class="footer-title">Restoran Sakura</h4>
+                                <p class="text-white-50">Menghadirkan cita rasa autentik Jepang dengan bahan-bahan
+                                    pilihan dan
+                                    pelayanan terbaik.</p>
+                                <div class="social-icons mt-3">
+                                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                    <a href="#" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-4 mb-md-0">
+                                <h4 class="footer-title">Tautan Cepat</h4>
+                                <ul class="list-unstyled">
+                                    <li><a href="#home"
+                                            class="text-white-50 text-decoration-none hover-primary">Beranda</a></li>
+                                    <li><a href="#menu" class="text-white-50 text-decoration-none hover-primary">Menu
+                                            Lengkap</a>
+                                    </li>
+                                    <li><a href="#order" class="text-white-50 text-decoration-none hover-primary">Pesan
+                                            Online</a>
+                                    </li>
+                                    <li><a href="#contact"
+                                            class="text-white-50 text-decoration-none hover-primary">Lokasi &
+                                            Kontak</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h4 class="footer-title">Newsletter</h4>
+                                <p class="text-white-50">Dapatkan promo dan update terbaru dari kami.</p>
+                                <form>
+                                    <div class="input-group">
+                                        <input type="email" class="form-control" placeholder="Email Anda"
+                                            aria-label="Email Newsletter">
+                                        <button class="btn btn-primary" type="button">Subscribe</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="row mt-5">
+                            <div class="col-12 text-center text-white-50">
+                                <p class="mb-0">© 2025 Restoran Sakura. Hak Cipta Dilindungi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+
+                <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+                <script src="script.js"></script>
+</body>
+
+</html>

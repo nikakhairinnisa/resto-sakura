@@ -1,0 +1,384 @@
+:root {
+    --primary-color: #d4af37;
+    --secondary-color: #8b4513;
+    --accent-color: #cb3737;
+    --light-color: #FCD8CD;
+    --dark-color: #333333;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+.navbar {
+    background-color: rgb(255, 214, 186);
+    box-shadow: 0 2px 10px rgba(247, 6, 6, 0.1);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: var(--accent-color) !important;
+}
+
+.nav-link {
+    color: var(--dark-color) !important;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+
+/* ====== Welcome Section (KAKKOII) ====== */
+.welcome-section {
+    background: #fff url('https://www.toptal.com/designers/subtlepatterns/uploads/topography.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.welcome-section h1 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 1px;
+}
+
+.welcome-section p.text-danger {
+    color: #b80000 !important;
+}
+
+.welcome-section .bg-danger {
+    background-color: #b80000 !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.welcome-section .bg-danger:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+
+.btn-primary {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #a52a2a;
+    border-color: #a52a2a;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(203, 55, 55, 0.3);
+}
+
+.btn-outline-primary {
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--accent-color);
+    color: rgb(255, 255, 255);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(55, 203, 80, 0.3);
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://i.pinimg.com/736x/0c/f9/c3/0cf9c33d52ba3b72b2e3a684638788bc.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    color: rgb(255, 255, 255);
+}
+
+.section-title {
+    position: relative;
+    margin-bottom: 40px;
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: var(--accent-color);
+}
+
+
+/* ====== PROMO FRIDAY STYLING ====== */
+.promo-friday-section {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+}
+
+.promo-friday-section .promo-image {
+  border-radius: 20px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.promo-friday-section .promo-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.promo-friday-section h2 span {
+  color: #2fa44e; /* Warna hijau matcha */
+}
+
+.promo-friday-section .btn-danger {
+  background-color: #b80000;
+  border: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.promo-friday-section .btn-danger:hover {
+  background-color: #900000;
+  transform: translateY(-3px);
+}
+
+
+  .promo-friday-section {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .promo-image {
+    max-width: 90%;
+    border: 6px solid #d4edda;
+    border-radius: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .promo-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 128, 0, 0.3);
+  }
+
+  @media (max-width: 767px) {
+    .promo-image {
+      max-width: 100%;
+      margin-bottom: 20px;
+    }
+  }
+
+
+
+.menu-card {
+    background-color: rgb(255, 173, 188);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+    margin-bottom: 30px;
+    height: 100%;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.menu-img {
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.menu-content {
+    padding: 20px;
+}
+
+.price {
+    color: var(--accent-color);
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+/* 🍨 Section Cuci Mulut */
+#dessert {
+  background: linear-gradient(180deg, #fffef8 0%, #fffdf5 100%);
+}
+
+#dessert .menu-card {
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#dessert .menu-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(255, 105, 97, 0.2);
+}
+
+#dessert .menu-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+#dessert .price {
+  color: #d63384;
+  font-weight: bold;
+}
+
+
+
+.testimonial-card {
+    background-color: rgb(255, 189, 189);
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 5px 15px rgba(235, 14, 14, 0.1);
+    margin-bottom: 30px;
+}
+
+.testimonial-text {
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: var(--accent-color);
+}
+
+.bg-light-custom {
+    background-color: var(--light-color);
+}
+
+footer {
+    background-color: var(--dark-color);
+    color: white;
+    padding: 60px 0 30px;
+}
+
+.footer-title {
+    color: #cb3737;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50px;
+    height: 2px;
+    background-color: var(--accent-color);
+}
+
+.social-icons a {
+    color: white;
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: all 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--accent-color);
+    transform: translateY(-5px);
+}
+
+.form-control {
+    padding: 12px 15px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin-bottom: 15px;
+}
+
+.form-control:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.25rem rgba(203, 55, 55, 0.25);
+}
+
+.reservation-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+    color: white;
+}
+
+.opening-hours {
+    list-style: none;
+    padding: 0;
+}
+
+.opening-hours li {
+    padding: 8px 0;
+    border-bottom: 1px dashed rgba(255, 255, 255, 0.2);
+}
+
+.opening-hours li:last-child {
+    border-bottom: none;
+}
+
+.menu-card {
+    color: black;
+}
+
+
+/* CSS Tambahan untuk membuat section jadi "Full Page" dan Centered */
+.promo-friday-section {
+    min-height: 100vh; /* Membuat tinggi section minimal 100% tinggi layar */
+    display: flex; /* Mengaktifkan Flexbox untuk penengahan vertikal */
+    align-items: center; /* Menengahkan konten secara vertikal */
+}
+
+/* Mengatur Judul Section yang rapi dan rata tengah di desktop */
+.section-title.promo-title {
+    font-size: 1.5rem;
+    color: #cc0000;
+    text-align: center;
+    border-bottom: 3px solid #cc0000;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/* Penyesuaian gambar agar responsif */
+.promo-image {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Pengaturan Tampilan Desktop (Large screens) */
+@media (min-width: 992px) {
+    .promo-row {
+        align-items: center; /* Memastikan konten di dalam row (gambar & teks) sejajar tengah vertikal */
+    }
+}
+
+
